@@ -201,12 +201,12 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
-| 5 | | | | |
-| 6 | | | | |
+| 1 |User |Inheritance|Student | |
+| 2 |User |Inheritance|GuidanceCounselor | |
+| 3 |Student |Association|Appointment | |
+| 4 |GuidanceCounselor |Association|Appointment | |
+| 5 |GuidanceCounselor |Composition|Schedule | |
+| 6 |Appointment |Association|Schedule | |
 
 ### Relationship Types
 
