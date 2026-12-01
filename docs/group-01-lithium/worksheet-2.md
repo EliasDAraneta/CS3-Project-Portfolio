@@ -201,12 +201,12 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 |User |Inheritance|Student | |
-| 2 |User |Inheritance|GuidanceCounselor | |
-| 3 |Student |Association|Appointment | |
-| 4 |GuidanceCounselor |Association|Appointment | |
-| 5 |GuidanceCounselor |Composition|Schedule | |
-| 6 |Appointment |Association|Schedule | |
+| 1 |User |Inheritance|Student |The Student class inherits the common attributes and methods of the User class, such as user_id, name, login(), and view_profile(). |
+| 2 |User |Inheritance|GuidanceCounselor |The GuidanceCounselor class inherits the common attributes and methods of the User class while having its own specialized attributes and methods. |
+| 3 |Student |Association|Appointment |A student can request and manage multiple appointments, while each appointment is associated with one student. |
+| 4 |GuidanceCounselor |Association|Appointment |A guidance counselor can handle multiple appointments, while each appointment is assigned to one counselor. |
+| 5 |GuidanceCounselor |Composition|Schedule |A guidance counselor maintains their own schedules, which contain available dates and time slots. |
+| 6 |Appointment |Association|Schedule |An appointment uses a schedule to check availability and reserve a time slot. |
 
 ### Relationship Types
 
